@@ -1,12 +1,12 @@
 ---
 slug: zh-cn
-title: "GitHub Copilot 研讨会"
+title: "GitHub Copilot 工作坊"
 authors:
   - geektrainer
 lastUpdated: 2026-09-28
 ---
 
-根据学习目标和期望的深入程度选择研讨会。**入门体验**提供 GitHub Copilot 引导式介绍，**真实场景开发**则使用完整应用程序和团队待办事项，练习面向生产环境的工作流。
+根据学习目标和想要深入探索的程度选择工作坊。**入门体验**将引导你了解 GitHub Copilot，**真实场景开发**则使用完整应用和团队待办事项，练习面向生产环境的工作流。
 
 ## 入门体验
 
@@ -26,7 +26,7 @@ lastUpdated: 2026-09-28
 
 ## 真实场景开发
 
-使用 Tailspin Toys 应用程序及其待办事项，在真实的软件开发生命周期中练习 GitHub Copilot。选择工作环境，然后规划、构建、测试、审查并交付有意义的更改。
+使用 Tailspin Toys 应用及其团队待办事项，在真实的软件开发生命周期中练习 GitHub Copilot。选择工作环境，然后规划、构建、测试、审查并交付有意义的更改。
 
 ### [浏览真实场景开发研讨会][real-world-development]
 
@@ -40,4 +40,4 @@ lastUpdated: 2026-09-28
 [first-steps-app]: first-steps/copilot-app/
 [first-steps-cli]: first-steps/copilot-cli/
 [first-steps-vscode]: first-steps/vscode/
-[real-world-development]: ../real-world-development/
+[real-world-development]: real-world-development/
